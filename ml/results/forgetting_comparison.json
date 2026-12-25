@@ -1,0 +1,30 @@
+{
+  "task": "Recall probability / forgetting prediction",
+  "dataset": "ml\\data\\review_history.csv",
+  "train_reviews": 900,
+  "held_out_reviews": 300,
+  "split_strategy": "user-level (75% train students / 25% held-out students)",
+  "best_model": "Logistic Regression",
+  "beats_rules_on_log_loss": true,
+  "beats_rules_on_brier": true,
+  "models": {
+    "Rule-Based Baseline (SM-2)": {
+      "log_loss": 0.4359,
+      "brier_score": 0.1413,
+      "auc_roc": 0.8946,
+      "accuracy": 0.78
+    },
+    "Logistic Regression": {
+      "log_loss": 0.4023,
+      "brier_score": 0.1265,
+      "auc_roc": 0.9031,
+      "accuracy": 0.8267
+    },
+    "Half-Life Regression (HLR)": {
+      "log_loss": 0.4024,
+      "brier_score": 0.124,
+      "auc_roc": 0.9049,
+      "accuracy": 0.8167
+    }
+  }
+}

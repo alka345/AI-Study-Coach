@@ -1,0 +1,65 @@
+doc_id,page_number,sentence,label
+cs_doc1,1,Routh Hurwitz criterion determines closed loop stability without factoring the characteristic polynomial.,1
+cs_doc1,1,A linear time invariant system is stable when all roots of the characteristic equation lie strictly in the left half s plane.,1
+cs_doc1,1,Every sign change in the first column of the Routh array equals the number of poles in the right half plane.,1
+cs_doc1,1,If an entire row of the Routh array becomes zero it indicates symmetric roots such as pairs on the imaginary axis.,1
+cs_doc1,1,Remember to write the array neatly using lined paper during class notes.,0
+cs_doc1,1,This chapter begins with a short historical remark from nineteenth century mechanics.,0
+cs_doc1,1,Students often highlight the first column with a blue pen before revising.,0
+cs_doc1,1,See the next section for two quick classroom practice problems.,0
+cs_doc2,2,Bode plot displays logarithmic magnitude in decibels and phase angle versus logarithmic frequency.,1
+cs_doc2,2,Each simple pole contributes a magnitude slope change of minus 20 dB per decade above its corner frequency.,1
+cs_doc2,2,Gain crossover frequency is the frequency where open loop magnitude equals unity or 0 dB.,1
+cs_doc2,2,Phase crossover frequency is the frequency where open loop phase angle equals minus 180 degrees.,1
+cs_doc2,2,Graph sheets are usually provided at the front desk during laboratory sessions.,0
+cs_doc2,2,We will revisit this figure briefly at the end of the lecture.,0
+cs_doc2,2,Keep a ruler nearby so your asymptote lines stay straight on paper.,0
+cs_doc2,2,The textbook prints these axes using thin grey gridlines.,0
+cs_doc3,3,Nyquist stability criterion counts net encirclements of the critical point minus one plus j zero in the GH plane.,1
+cs_doc3,3,The Nyquist equation N equals P minus Z relates encirclements N open loop unstable poles P and closed loop unstable poles Z.,1
+cs_doc3,3,For an open loop stable system closed loop stability requires zero clockwise encirclements of minus one plus j zero.,1
+cs_doc3,3,Gain margin is the reciprocal of the open loop magnitude evaluated at the phase crossover frequency.,1
+cs_doc3,3,The diagram on the chalkboard was drawn using two different chalk colors.,0
+cs_doc3,3,Pause the video recording here if you want to copy the contour sketch.,0
+cs_doc3,3,Most exam handbooks place polar plots right after the frequency table.,0
+cs_doc3,3,This paragraph continues the discussion from the previous handout page.,0
+cs_doc4,4,Root locus shows how closed loop poles move in the s plane as forward loop gain K varies from zero to infinity.,1
+cs_doc4,4,Root locus branches start at open loop poles when K equals zero and terminate at open loop zeros as K tends to infinity.,1
+cs_doc4,4,A point on the real axis belongs to the root locus if the total number of open loop poles and zeros to its right is odd.,1
+cs_doc4,4,Breakaway and break in points on the real axis satisfy the condition dK divided by ds equals zero.,1
+cs_doc4,4,Students should bring a calculator to verify complex angles quickly.,0
+cs_doc4,4,The lecture notes include a blank margin on the right for personal comments.,0
+cs_doc4,4,Try sketching the rough shape before opening the solution key.,0
+cs_doc4,4,This example was originally assigned as a Friday homework problem.,0
+cs_doc5,5,A PID controller combines proportional integral and derivative actions to shape transient and steady state response.,1
+cs_doc5,5,Integral action adds a pole at the origin and eliminates steady state error for a unit step input.,1
+cs_doc5,5,Derivative action improves damping reduces peak overshoot and speeds up settling without changing steady state error.,1
+cs_doc5,5,Phase lead compensator adds positive phase angle and increases system bandwidth and phase margin.,1
+cs_doc5,5,Lab kits for this module are stored inside cabinet number three.,0
+cs_doc5,5,Ask the teaching assistant if a jumper wire appears loose.,0
+cs_doc5,5,Notice how the slide title uses bold uppercase formatting.,0
+cs_doc5,5,The summary box below repeats our timetable for the week.,0
+cs_doc6,6,Steady state error for a unity feedback system depends on system type and the static error constants Kp Kv and Ka.,1
+cs_doc6,6,For a Type 1 system steady state error is zero for a step input and equals 1 divided by Kv for a ramp input.,1
+cs_doc6,6,Transfer function is defined as the ratio of Laplace transform of output to input assuming zero initial conditions.,1
+cs_doc6,6,The state space model is controllable when the controllability matrix has full row rank equal to system order n.,1
+cs_doc6,6,The appendix lists standard Laplace transform tables for reference.,0
+cs_doc6,6,Turn to page twelve if you want to check the symbol glossary.,0
+cs_doc6,6,Double check your handwriting when copying matrix subscripts.,0
+cs_doc6,6,This concludes our introductory handout for the semester.,0
+cs_doc7,7,Damping ratio zeta less than one produces an underdamped second order response with oscillatory overshoot.,1
+cs_doc7,7,Percentage maximum overshoot depends solely on the damping ratio zeta and decreases as zeta increases.,1
+cs_doc7,7,Settling time for the two percent tolerance band is approximated by four divided by zeta times natural frequency omega n.,1
+cs_doc7,7,A system is marginally stable when non repeated poles lie on the imaginary axis and no poles lie in the right half plane.,1
+cs_doc7,7,Keep your formula sheet folded neatly beside your practice notebook.,0
+cs_doc7,7,Coffee breaks usually happen halfway through the Saturday workshop.,0
+cs_doc7,7,The instructor skipped the optional derivation due to time limits.,0
+cs_doc7,7,Next week covers two worked previous year problems from GATE EE.,0
+cs_doc8,8,Observability requires that the observability matrix has full column rank equal to the number of state variables.,1
+cs_doc8,8,Adding a closed loop zero pulls the root locus branches to the left improving relative stability.,1
+cs_doc8,8,Phase lag compensator improves steady state accuracy by increasing low frequency gain without sharply reducing stability.,1
+cs_doc8,8,Time constant tau of a first order system is the time required to reach 63.2 percent of its final steady state value.,1
+cs_doc8,8,Email the study group coordinator if you need a printed copy of the notes.,0
+cs_doc8,8,The margins on this handout were resized for duplex printing.,0
+cs_doc8,8,Save a digital backup copy of your own notebook scans after class.,0
+cs_doc8,8,More optional reading links are listed at the bottom of the syllabus.,0

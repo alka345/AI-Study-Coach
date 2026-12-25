@@ -1,0 +1,45 @@
+{
+  "task": "Key-point sentence classification",
+  "dataset": "ml\\data\\control_systems_sentences.csv",
+  "train_sentences": 48,
+  "held_out_sentences": 16,
+  "held_out_docs": [
+    "cs_doc7",
+    "cs_doc8"
+  ],
+  "models": {
+    "TextRank (Production Baseline)": {
+      "precision": 0.625,
+      "recall": 0.625,
+      "f1": 0.625,
+      "accuracy": 0.625,
+      "tp": 5,
+      "fp": 3,
+      "fn": 3,
+      "status": "evaluated"
+    },
+    "TF-IDF + Logistic Regression": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "status": "evaluated"
+    },
+    "BERT / DistilBERT (Fine-Tuned)": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "base_model": "distilbert-base-uncased",
+      "epochs": 5,
+      "device": "cpu",
+      "status": "evaluated"
+    }
+  }
+}

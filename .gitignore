@@ -1,0 +1,31 @@
+# Secrets & environment variables (NEVER commit real keys to GitHub)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Python / Backend
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+
+# IDE / OS
+.vscode/settings.json
+.DS_Store
+Thumbs.db
+# Backups, large ML weights & logs (NEVER commit user data snapshots or weights)
+backups/
+ml/artifacts/bert_keypoints/
+*.log

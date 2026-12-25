@@ -1,0 +1,45 @@
+{
+  "selected": "Logistic Regression",
+  "model": {
+    "type": "logistic_regression",
+    "feature_names": [
+      "log1p_lag",
+      "repetitions",
+      "log1p_prev_interval",
+      "ease_centered",
+      "accuracy",
+      "log1p_wrong"
+    ],
+    "weights": [
+      -1.493883,
+      0.643301,
+      0.439977,
+      -0.029724,
+      0.399321,
+      -0.161069
+    ],
+    "bias": -0.244003,
+    "means": [
+      1.552455,
+      1.812222,
+      1.24196,
+      0.324022,
+      0.674041,
+      0.750203
+    ],
+    "stds": [
+      0.78673,
+      1.579474,
+      0.506597,
+      0.351276,
+      0.285975,
+      0.558134
+    ]
+  },
+  "metrics": {
+    "log_loss": 0.4023,
+    "brier_score": 0.1265,
+    "auc_roc": 0.9031,
+    "accuracy": 0.8267
+  }
+}
